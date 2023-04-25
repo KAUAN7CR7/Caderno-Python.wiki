@@ -36,3 +36,5 @@ Quando aplicar utilizar o número por extenso para que não de erro.
 
 ## 2 - Exercicios de Programação
 1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
+
+respostas:https://github.com/KAUAN7CR7/Caderno-Python/blob/main/multiplicador.py
